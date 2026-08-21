@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Isaac Vera — Redil Studio"
+description = "Landing page VSL para Isaac Vera, productor musical y fundador de Redil Studio, diseñada para presentar su sonido y convertir visitas en solicitudes de producción."
+version = "1.0.0"
+id = "artifacts/isaac-vera-landing"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24052
+
+[services.development]
+run = "pnpm --filter @workspace/isaac-vera-landing run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/isaac-vera-landing", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/isaac-vera-landing/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24052"
+BASE_PATH = "/"

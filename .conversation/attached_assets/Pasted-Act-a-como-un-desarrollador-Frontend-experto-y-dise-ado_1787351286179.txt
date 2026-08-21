@@ -1,0 +1,77 @@
+Actúa como un desarrollador Frontend experto y diseñador UX/UI enfocado en conversiones y generación de leads. Necesito que crees una Landing Page tipo VSL (Video Sales Letter) Funnel usando React, Vite y Tailwind CSS. El objetivo de esta página es que los usuarios escuchen la música del artista (Isaac Vera), conozcan su autoridad en la industria y terminen contratando sus servicios de producción musical.
+
+1. Paleta de Colores y Estilo Visual:
+
+Fondo principal: Tonos grises oscuros y elegantes (ej. bg-gray-900 y bg-zinc-900).
+
+Acentos y Call to Action (CTA): Verde oscuro vibrante y profesional (ej. emerald-600 o green-700) para botones, iconos y palabras clave en los títulos. Letras en blanco o gris claro (text-gray-200) para contraste y lectura fluida.
+
+Tipografía: Sans-serif moderna, limpia y geométrica (como Inter o Poppins).
+
+2. Estructura de la Landing Page (De arriba hacia abajo):
+
+Sección 1: Hero Section (El Hook y el VSL)
+
+Un título principal (H1) grande, centrado y persuasivo: "El Sonido Detrás del Éxito: Descubre a Isaac Vera y Lleva tu Proyecto Musical al Siguiente Nivel." Resalta la frase "Siguiente Nivel" con el color verde de acento.
+
+Debajo del título, un contenedor centrado con aspecto 16:9 (aspect-video, max-w-4xl) simulando un reproductor de YouTube para el VSL. Ponle un overlay gris oscuro con un ícono de "Play" en verde.
+
+Inmediatamente debajo del video, un botón grande, animado (hover effect, scale) en color verde que diga: "Quiero Trabajar en mi Próximo Sencillo". Este botón debe llevar ancla a la sección de contacto.
+
+Sección 2: Portafolio Musical (Spotify Grid)
+
+Un subtítulo (H2) centrado: "Escucha el Resultado: Más de 100k Seguidores Respaldan este Sonido"
+
+Crea un grid responsivo (grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6).
+
+CRÍTICO: A continuación te proporciono los 10 iframes de Spotify. Debes integrarlos en el grid. Asegúrate de convertir los atributos HTML a JSX válido para React (por ejemplo, cambiar style="border-radius:12px" a style={{borderRadius: '12px'}}, allowfullscreen a allowFullScreen, y frameBorder a frameBorder="0" o eliminarlo si usas CSS).
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/0HqFNsWLCR5B1hFBoMEOCQ?utm_source=generator&si=2405863004894b76](https://open.spotify.com/embed/track/0HqFNsWLCR5B1hFBoMEOCQ?utm_source=generator&si=2405863004894b76)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/7ItEJmOPIZcCIH5OvOMHDM?utm_source=generator&si=4f16dd535e604a4b](https://open.spotify.com/embed/track/7ItEJmOPIZcCIH5OvOMHDM?utm_source=generator&si=4f16dd535e604a4b)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/1YQpjsmYT80fpWxYRD6MNh?utm_source=generator&si=fe505f9b0ed045ee](https://open.spotify.com/embed/track/1YQpjsmYT80fpWxYRD6MNh?utm_source=generator&si=fe505f9b0ed045ee)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/67AXMQ4MwESKCS3wmrUqZj?utm_source=generator&si=b9e46246149047fb](https://open.spotify.com/embed/track/67AXMQ4MwESKCS3wmrUqZj?utm_source=generator&si=b9e46246149047fb)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/1cpMmTkSLEdZK1Hf1qjhIs?utm_source=generator&si=5cea627b86d545c9](https://open.spotify.com/embed/track/1cpMmTkSLEdZK1Hf1qjhIs?utm_source=generator&si=5cea627b86d545c9)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/5vPtLTB2m4NUtWVVJ0mjid?utm_source=generator&si=38e32df848c84a41](https://open.spotify.com/embed/track/5vPtLTB2m4NUtWVVJ0mjid?utm_source=generator&si=38e32df848c84a41)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/5iZih3vI8FKC5dfYKXZS0u?utm_source=generator&si=79283cff09f0404f](https://open.spotify.com/embed/track/5iZih3vI8FKC5dfYKXZS0u?utm_source=generator&si=79283cff09f0404f)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/4IpPZDPeRuybd9X0yCGZVW?utm_source=generator&si=f651284a6aca45d0](https://open.spotify.com/embed/track/4IpPZDPeRuybd9X0yCGZVW?utm_source=generator&si=f651284a6aca45d0)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/23iVFNv3HV5sygS1VOid2o?utm_source=generator&si=ea691b072fcb4c11](https://open.spotify.com/embed/track/23iVFNv3HV5sygS1VOid2o?utm_source=generator&si=ea691b072fcb4c11)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="[https://open.spotify.com/embed/track/2iRftgp8DhbOw199T5e4Oa?utm_source=generator&si=d813fb2c2cab48ae](https://open.spotify.com/embed/track/2iRftgp8DhbOw199T5e4Oa?utm_source=generator&si=d813fb2c2cab48ae)" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+Sección 3: Biografía y Autoridad (About Isaac)
+
+Layout de 2 columnas en desktop (1 en móvil).
+
+A la izquierda: Un placeholder con diseño elegante para una foto profesional de Isaac.
+
+A la derecha:
+
+Subtítulo (H3): "De Got Talent Chile a tu Próxima Producción"
+
+Texto: "Isaac Vera es un cantautor, baterista y productor musical chileno. Reconocido a nivel nacional tras obtener el prestigioso Botón de Oro en Got Talent Chile, Isaac ha consolidado su carrera liderando Redil Worship y operando desde Redil Studio. Su enfoque no es solo hacer música, sino crear experiencias sonoras con propósito. Si buscas calidad de industria, una mezcla impecable y masterización profesional, estás en el lugar correcto."
+
+Sección 4: Cierre del Funnel y Contacto (Lead Generation)
+
+Un bloque final con un fondo gris ligeramente distinto para separar visualmente (bg-gray-800).
+
+Título: "¿Listo para profesionalizar tu sonido?"
+
+Subtítulo: "Agenda una sesión de producción, cotiza tu mezcla o masterización hoy mismo."
+
+Un formulario de contacto limpio (campos: Nombre, Email, Cuéntame sobre tu proyecto) y un botón de submit grande en color verde.
+
+Requerimientos Técnicos:
+
+Diseño 100% responsivo (Mobile First).
+
+Usa íconos de lucide-react si necesitas ilustrar el formulario o el reproductor de video.
+
+Entrega el código completo de App.jsx y los componentes necesarios estructurados de manera limpia.
