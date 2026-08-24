@@ -2,9 +2,13 @@
   "name": "workspace",
   "version": "0.0.0",
   "license": "MIT",
+  "homepage": "https://github.com/tizianabogdan05-tech/IsaacVera.github.io.git",
   "scripts": {
-    "preinstall": "sh -c 'rm -f package-lock.json yarn.lock; case \"$npm_config_user_agent\" in pnpm/*) ;; *) echo \"Use pnpm instead\" >&2; exit 1 ;; esac'",
-    "build": "pnpm run typecheck && pnpm -r --if-present run build",
+    "dev": "pnpm --filter @workspace/isaac-vera-landing run dev",
+    "preview": "pnpm --filter @workspace/isaac-vera-landing run serve",
+    "build": "pnpm --filter @workspace/isaac-vera-landing run build",
+    "predeploy": "npm run build",
+    "deploy": "pnpm --filter @workspace/isaac-vera-landing run deploy",
     "typecheck:libs": "tsc --build",
     "typecheck": "pnpm run typecheck:libs && pnpm -r --filter \"./artifacts/**\" --filter \"./scripts\" --if-present run typecheck"
   },

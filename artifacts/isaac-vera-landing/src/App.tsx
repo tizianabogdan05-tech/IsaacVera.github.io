@@ -1,7 +1,7 @@
 import { type FormEvent, type ReactNode, useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowRight, Check, Instagram, Mail, Menu, Play, Send, X, Youtube } from 'lucide-react';
-import portraitPath from '../../../.conversation/attached_assets/687829744_18594253123020973_4079359211093440211_n_1787351405309.jpg';
-import redilLogoPath from '../../../.conversation/attached_assets/504127907_17969612918906792_1528725769521771045_n_1787351431183.jpg';
+import portraitPath from './assets/perfil.jpg';
+import redilLogoPath from './assets/logo.jpg';
 
 type RevealProps = { children: ReactNode; className?: string };
 
@@ -83,7 +83,7 @@ function App() {
       <header className="fixed left-0 right-0 top-0 z-30 border-b hairline bg-[hsl(var(--background)/.84)] backdrop-blur-xl">
         <div className="mx-auto flex h-[76px] max-w-[1280px] items-center justify-between px-6 lg:px-10">
           <a href="#inicio" data-testid="link-home" className="group flex items-center gap-3">
-            <img src={redilLogoPath} alt="Redil" className="h-8 w-8 rounded-full object-cover mix-blend-screen opacity-90" />
+            <img src={redilLogoPath} alt="Redil" className="h-8 w-8 object-contain invert mix-blend-screen opacity-90" />
             <span className="font-mono-custom text-[11px] uppercase tracking-[.24em] text-[hsl(var(--foreground))]">Isaac Vera</span>
           </a>
           <nav className="hidden items-center gap-9 md:flex" aria-label="Navegación principal">
@@ -301,7 +301,7 @@ function App() {
 
       <footer className="px-6 py-10 lg:px-10">
         <div className="mx-auto flex max-w-[1280px] flex-col justify-between gap-7 border-t hairline pt-7 md:flex-row md:items-end">
-          <div><img src={redilLogoPath} alt="Redil Studio" className="mb-4 h-10 w-10 rounded-full object-cover mix-blend-screen" /><p className="font-mono-custom text-[9px] uppercase tracking-[.16em] text-[hsl(var(--muted-foreground))]">Redil Studio / Santiago de Chile</p></div>
+          <div><img src={redilLogoPath} alt="Redil Studio" className="mb-4 h-10 w-10 object-contain invert mix-blend-screen" /><p className="font-mono-custom text-[9px] uppercase tracking-[.16em] text-[hsl(var(--muted-foreground))]">Redil Studio / Santiago de Chile</p></div>
           <div className="flex flex-col gap-3 text-left md:items-end"><p className="font-display text-lg italic">Hecho para sonar a ti.</p><p className="font-mono-custom text-[9px] uppercase tracking-[.14em] text-[hsl(var(--muted-foreground))]">© {new Date().getFullYear()} Isaac Vera</p></div>
         </div>
       </footer>
